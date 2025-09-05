@@ -27,8 +27,8 @@ const iceServers = [
     { urls: 'stun:stun.l.google.com:19302' },
     {
         urls: 'turn:relay1.expressturn.com:3480',
-        username: 'efPU52K4SLOQ34W2QY',
-        credential: '1TJPNFxHKXrZfelz'
+        username: '000000002072436849',
+        credential: 'enPV3dfJKWb5oCMRPS7enDbCegg='
     }
 ]
 export default function PeerProvider({

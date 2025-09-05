@@ -26,7 +26,7 @@ export function usePeer() {
 const iceServers = [
     { urls: 'stun:stun.l.google.com:19302' },
     {
-        urls: 'relay1.expressturn.com:3480',
+        urls: 'turn:relay1.expressturn.com:3480',
         username: 'efPU52K4SLOQ34W2QY',
         credential: '1TJPNFxHKXrZfelz'
     }
